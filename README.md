@@ -2,14 +2,22 @@
 
 ### Data Scientist & AI Engineer
 
-Passionné par la donnée et les systèmes intelligents, je construis des solutions qui transforment des données brutes en insights actionnables. Toujours en apprentissage, toujours en train de construire.
-
+Data Scientist & AI Engineer, certifié DataCamp AI Engineer Associate et IBM Data Science Professional.
+ 
+Je rends l'IA concrète pour les entreprises et les organisations : analyse et modélisation de données, assistants IA qui répondent à partir de vos documents (RAG), automatisation des tâches répétitives et solutions sur mesure, déployées et utilisables par vos équipes.
+ 
+Mon fil rouge : des outils simples, locaux, expliqués sans jargon. Je travaille notamment sur des modèles d'IA qui comprennent nos langues locales, avec des modèles de traduction et de reconnaissance vocale en éwé publiés sur Hugging Face.
+ 
+Lead Data & IA de la communauté TDEV, je forme aussi des équipes et des jeunes à la data science et à l'IA.
+ 
+Pour un projet, une formation ou un accompagnement : écrivez-moi.
 ---
 
 ## À propos de moi
 
 - Data Scientist & AI Engineer
-- Actuellement : **Kabiyè–Èʋɛ NLP Toolkit** — traduction automatique FR ↔ Éwé avec NLLB-200 fine-tuné par LoRA — et **tuteur Kira Learning** du programme national de formation en IA
+- Actuellement : **Kabiyè–Èʋɛ NLP Toolkit** — traduction automatique FR ↔ Éwé avec NLLB-200 fine-tuné par LoRA, modèle ASR leger, dictionnaire FR - EWE — et **tuteur Kira Learning** du programme national de formation en IA
+- Licence Fondamentale en **Intelligence Artificielle et Big Data** a l'école Nationale Polytechnique .
 - Certifications :**IBM Data Science Professional Certificate**(IBM), **AI Engineer Associate**(DataCamp) , **Python Data Associate**(DataCamp),**Google AI profesional** (Google)
 - J'utilise les outils d'IA pour booster ma productivité et accélérer mon apprentissage
 - Basé à **Lomé, Togo**
