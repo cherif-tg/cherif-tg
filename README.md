@@ -101,9 +101,11 @@ Pour un projet, une formation ou un accompagnement : écrivez-moi.
 ---
 ## Certifications
 
-- **AI Engineer for Data Scientists Associate** — DataCamp, Mai 2026 — [Voir le certificat](https://cherif-tggithubio.vercel.app/certif-ai-engineer.pdf)
-- **Python Data Associate** — DataCamp, 4 mai 2026 — [Voir le certificat](https://cherif-tggithubio.vercel.app/certif-python-data-associate.pdf)
-- **Data Scientist Career Track** — DataCamp, 2025 – 2026
+- **IBM Data Science Professional Certificate** - IBM , Decembre 2026 - [Voir le certificat](https://cherif-tggithubio.vercel.app/CourseraL74Y8VBHNNOH.pdf)
+- **AI Engineer for Data Scientists Associate** - DataCamp, Mai 2026 - [Voir le certificat](https://cherif-tggithubio.vercel.app/certif-ai-engineer.pdf)
+- **Google AI Professional** - Google , Aout 2026 - [Voir le certificat](https://cherif-tggithubio.vercel.app/certif-google-ai.pdf)
+- **Python Data Associate** — DataCamp, 4 mai 2026 - [Voir le certificat](https://cherif-tggithubio.vercel.app/certif-python-data-associate.pdf)
+
 
 ---
 
